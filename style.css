@@ -1,0 +1,71 @@
+input {
+    width: 100px;
+    height: 55px;
+    background-color: #f0f0f0;
+    outline: none;
+    display: grid;
+    font-size: 18px;
+    color: rgb(54, 54, 54);
+    border: none;
+}
+
+b {
+    font: 25px arial;
+}
+
+input:hover {
+    background-color: gray;
+}
+
+table,
+tr,
+td {
+    width: 800px;
+    height: 50px;
+    border-collapse: collapse;
+    text-align: center;
+    border: 1px solid black;
+    background-color: rgb(70, 70, 70);
+}
+
+button {
+    font-size: 13;
+    width: 100%;
+    height: 45px;
+    background-color: #0066b8;
+    cursor: pointer;
+    padding: 9px 50px;
+    border: 1px solid rgb(141, 141, 141);
+    color: white;
+}
+
+body {
+    background: url(https://img.freepik.com/vetores-gratis/fundo-de-fronteira-de-onda-de-luz_53876-78863.jpg?size=626&ext=jpg);
+
+    background-size: 100%;
+    font-family: arial;
+}
+
+div {
+    color: #0066b8;
+    width: 150px;
+    padding: 40px;
+    position: absolute;
+    top: 35%;
+    left: 40%;
+    background: #2f3640;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: bold;
+    margin: 1em auto;
+    height: 115px;
+    width: 200px;
+}
+.opcoes{
+    width: 800px;
+    
+}
+
+.definicao {
+    background-color: aqua;
+}
